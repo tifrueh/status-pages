@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Status</title>
+    <style type="text/css" media="screen">
+      :root {
+          --red: #e06c75;
+          --green: #98c379;
+          --yellow: #e5c07b;
+          --blue: #61afef;
+          --magenta: #c678dd;
+          --cyan: #56b6c2;
+          --white: #dcdfe4;
+          --black: #282c34;
+      }
+
+      body, html {
+        background-color: var(--black);
+        color: var(--white);
+      }
+
+      body {
+        margin: 3em;
+        text-align: center;
+      }
+
+      h1 {
+        color: var(--blue);
+      }
+
+      p#dns {
+        background-color: var(--green);
+        color: var(--black);
+        font-family: monospace;
+        font-size: 2em;
+        padding: .5em;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>STATUS: UP</h1>
+    <p>The machine with the name</p>
+    <p id="dns">N/A</p>
+    <p>is up and running!</p>
+    <script>
+      document.getElementById("dns").textContent=document.location;
+    </script>
+  </body>
+</html>
